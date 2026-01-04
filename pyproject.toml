@@ -1,0 +1,11 @@
+[project]
+name = "pdf-numerator"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6",
+    "PyMuPDF"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
